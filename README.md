@@ -21,7 +21,7 @@ A Fictional company has several employees with access to cloud applications, int
  |-------------|------------|--------------------------------|------------|
  | John Benson | HR         | Payroll, Employee Records      | Medium     |
  | Alice jerk  | Finance    | Payroll, Admin Portal, Billing | High       |
- | Aliyah joe  | IT         | Admin Portal, Cloud Console    | Medium     |
+ | Aliyah joe  | IT         | Admin Portal, Cloud Console    | High       |
  | Sam Kobb    | Marketing  | Billing, Social Media tools    | Medium     | 
 
  ## Findings 
